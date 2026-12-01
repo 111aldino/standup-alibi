@@ -1,3 +1,5 @@
+"""Standup Alibi Sprint — writes the one-sentence entry to /output/entry.txt."""
+
 import os
 
 ENTRY = "My neighbor's rooster learned to mimic my 9 a.m. standup alarm, so I spent the meeting debugging which of us was the cron job."
